@@ -7,17 +7,18 @@ permalink: /weeks/week-11/
 
 # 時間勞動
 
-> 請保留具體的現場、材料、語句或身體感受。
+> 時間如何定義? 數字是冰冷的；體感是溫熱的。 不同的計時方式是否在體感上帶來不同跨度的時間感?
 
 ## TRACE｜痕跡
 
-放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 ![時鐘1]({{ '/assets/images/leafclock01.jpg' | relative_url }})
+我的綠葉時鐘，抹去精準的時間刻度，以逐漸乾枯的葉片取而代之。在沒有數字但有變化的時間流動之下，我們能估計過了多久嗎? 
+詳見以下 YouTube 影片:
 https://youtube.com/shorts/J0EI83xXbyg
 
 
 ![時鐘2]({{ '/assets/images/leafclock02.jpg' | relative_url }})
-
+我和紜辰的幸運時鐘，同樣來自野花園。
 
 ## FRICTION｜摩擦
 
