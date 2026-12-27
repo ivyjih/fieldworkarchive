@@ -12,6 +12,9 @@ permalink: /weeks/week-12/
 ## TRACE｜痕跡
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
+![故事1]({{ '/assets/images/story01.jpg' | relative_url }}) 
+![故事2]({{ '/assets/images/story02.jpg' | relative_url }}) 
+![故事3]({{ '/assets/images/story03.jpg' | relative_url }}) 
 
 ## FRICTION｜摩擦
 
