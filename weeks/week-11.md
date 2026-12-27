@@ -22,13 +22,16 @@ https://youtube.com/shorts/J0EI83xXbyg
 
 ## FRICTION｜摩擦
 
-雖然體感時間常有不均等的經驗，例如: 緊張時感覺時間過很慢，或是輕鬆玩樂時感覺時間飛逝。原本對於鐘面上的時間是非常精準且一致的印象。直到閱讀了本周的讀物 Bastian 的 Fatally Confused: Telling the Time in the Midst of Ecological Crises，內容列舉了不同概念為基礎設計的計時器，不同尺度的計時器，也大大轉移我們的觀察立足點以至於影響對時間的認知，原本客觀的事實開始動搖。例如: 末日之鐘（Doomsday Clock）、100 個月計劃（One Hundred Months project）、萬年鐘（10,000 Year Clock / Long Now Foundation），甚至看似客觀的協調世界時（UTC）銫原子鐘也因為地球自轉逐漸產生誤差，另外革龜鐘（Condensed Clocks）的概念揭示了人類面對遠古生物革龜加速減少時，反應緩慢的矛盾。
+雖然體感時間常有不均等的經驗，例如: 緊張等待時感覺時間緩慢，或是輕鬆玩樂時感覺時間飛逝。原本對於鐘面上的時間是非常精準且一致的印象，但是當我們開始改造時鐘，即使只是遮掉刻度或是拔掉一根指針，即使其餘的轉動節奏不變，感知上已與先前的理性認知莫名地有所不同。
 
 ## CONNECTION｜連結
 
-選擇本週閱讀或課堂案例中的一個概念。它如何改變你對上述瞬間的理解？
+閱讀了本周的讀物 Bastian 的 Fatally Confused: Telling the Time in the Midst of Ecological Crises，內容列舉了不同概念為基礎設計的計時器，不同尺度的計時器，也大大轉移我們的觀察立足點以至於影響對時間的認知，原本客觀的事實開始動搖。例如: 末日之鐘（Doomsday Clock）、100 個月計劃（One Hundred Months project）、萬年鐘（10,000 Year Clock / Long Now Foundation），甚至看似客觀的協調世界時（UTC）銫原子鐘也因為地球自轉逐漸產生誤差，另外革龜鐘（Condensed Clocks）的概念揭示了人類面對遠古生物革龜加速減少時，反應緩慢的矛盾。
+
+畢竟規則是人制定、刻度也是人畫出來的，而真正的時間是這樣走嗎? 在自然環境並非永久穩定的前提下，或許還真不太一定。
+
 
 ## NEXT MOVE｜下一步
 
-如果把這個發現轉化成工具、介面、規則、身體技術或作品，你下一步會測試什麼？
+或許來做個心情時鐘，把自己不同情緒狀態下數60秒的節奏記錄下來，看看當喜、怒、哀、樂...各種不同時間節奏擺在一起時，各自會有何不同?
 
