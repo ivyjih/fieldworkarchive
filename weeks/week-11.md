@@ -13,6 +13,9 @@ permalink: /weeks/week-11/
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 ![時鐘1]({{ '/assets/images/leafclock01.jpg' | relative_url }})
+https://youtube.com/shorts/J0EI83xXbyg
+
+
 ![時鐘2]({{ '/assets/images/leafclock02.jpg' | relative_url }})
 
 
