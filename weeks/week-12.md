@@ -13,7 +13,13 @@ permalink: /weeks/week-12/
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 ![故事1]({{ '/assets/images/story01.jpg' | relative_url }}) 
+我們組抽到的
+故事背景: 一次性交通工具 / 人人皆醫生 / 沒人住地球 / "USE" 是禁語
+故事角色: 小孩、靈媒、垃圾蒐集者、邊緣人
+呈現方式: 公開演講
+
 ![故事2]({{ '/assets/images/story02.jpg' | relative_url }}) 
+
 ![故事3]({{ '/assets/images/story03.jpg' | relative_url }}) 
 
 ## FRICTION｜摩擦
