@@ -50,9 +50,9 @@ permalink: /weeks/week-16/
 4. 實際運作或觀眾經驗
 5. 影片、聲音或互動版本連結
 
-**遊戲說明網站:** https://panda-lmvz3g.canva.link/fantasymap
+* **遊戲說明網站:** https://panda-lmvz3g.canva.link/fantasymap
 
-**幻想地圖網站:** https://earth.google.com/earth/d/1gU9RDNLJ813UaBoG0-fubACiVayxvjxu?usp=sharing
+* **幻想地圖網站:** https://earth.google.com/earth/d/1gU9RDNLJ813UaBoG0-fubACiVayxvjxu?usp=sharing
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
