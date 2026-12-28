@@ -24,8 +24,13 @@ permalink: /weeks/week-16/
 ## ENCOUNTER｜作品如何被經驗？
 
 * 觀眾首先遇見什麼？
+
 * 他們可以或必須做什麼？
+進入手機版遊戲說明網頁 → 點選遊戲說明書 → 選擇桌上的一張實體圖案透明卡片 → 打開導引地圖，骰子決定球面步數，到達一個特徵ICON → 走到戶外尋找與選定的特徵ICON相似的實際地點/材質 → 拍下幻想照片 → 為幻想地點命名並寫下小故事 → 記下定位連結 → 將以上資訊貼到投稿表單並提交 → 查看幻想地圖上自己與他人的成果
+
+
 * 作品如何分配觀看、聆聽、移動、等待、觸碰或拒絕？
+
 * 哪些事情不會被直接解釋？
 
 如果作品有特定操作方式、路徑或時間條件，請在此說明。
@@ -41,6 +46,9 @@ permalink: /weeks/week-16/
 3. 作品與身體／場域的關係
 4. 實際運作或觀眾經驗
 5. 影片、聲音或互動版本連結
+
+遊戲說明網站: https://panda-lmvz3g.canva.link/fantasymap
+幻想地圖網站: https://earth.google.com/earth/d/1gU9RDNLJ813UaBoG0-fubACiVayxvjxu?usp=sharing
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
