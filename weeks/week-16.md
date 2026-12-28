@@ -99,4 +99,4 @@ permalink: /weeks/week-16/
 
 * 有部分遊戲概念與插圖靈感來自 René Magritte 的作品，謝謝 Magritte 豐富了我的青少年時期，以此作品向這位大師致敬。
 
-* 此作品可以算是我 2024 年的作品《奇幻森林》的延續創作。《奇幻森林 Fantastic Forest》: https://arcg.is/maqe9
+* 此作品可以算是我 2024 年的故事地圖作品《奇幻森林》的延續創作。《奇幻森林 Fantastic Forest》: https://arcg.is/maqe9
