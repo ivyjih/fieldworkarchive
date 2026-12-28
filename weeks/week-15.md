@@ -11,7 +11,13 @@ permalink: /weeks/week-15/
 
 ## TRACE｜痕跡
 
-放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
+![地圖4]({{ '/assets/images/map04.png' | relative_url }}) 
+![地圖5]({{ '/assets/images/map05.png' | relative_url }}) 
+![地圖6]({{ '/assets/images/map06.png' | relative_url }}) 
+我到清大試做的幻想地點。
+
+![地圖7]({{ '/assets/images/map07.png' | relative_url }}) 
+邀請幾位同學幫我試玩幻想地圖，感謝參與的大家。
 
 ## FRICTION｜摩擦
 
