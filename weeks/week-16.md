@@ -47,15 +47,10 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
-放入能夠理解作品空間、尺度、材料與互動關係的圖片。
-
-建議包含：
-
-1. 作品全景
-2. 關鍵細節
-3. 作品與身體／場域的關係
-4. 實際運作或觀眾經驗
-5. 影片、聲音或互動版本連結
+![地圖8]({{ '/assets/images/map08.jpg' | relative_url }})
+幻想地圖網站、手機板說明網站以及其他實體道具。
+![地圖9]({{ '/assets/images/map09.jpg' | relative_url }})
+![地圖10]({{ '/assets/images/map10.jpg' | relative_url }})
 
 * **遊戲說明網站:** https://panda-lmvz3g.canva.link/fantasymap
 
