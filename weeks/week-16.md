@@ -48,7 +48,7 @@ permalink: /weeks/week-16/
 ## DOCUMENTATION｜作品紀錄
 
 ![地圖8]({{ '/assets/images/map08.JPG' | relative_url }})
-幻想地圖網站、手機板說明網站以及其他實體道具。
+幻想地圖網站、手機版說明網站以及其他實體道具。
 ![地圖9]({{ '/assets/images/map09.JPG' | relative_url }})
 ![地圖10]({{ '/assets/images/map10.JPG' | relative_url }})
 
